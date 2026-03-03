@@ -1,0 +1,14 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+
+.main-content {
+  flex: 1;
+  margin-top: 70px; /* Height of navbar */
+  min-height: calc(100vh - 70px - 300px); /* Viewport height minus navbar and footer */
+  width: 100%;
+}
